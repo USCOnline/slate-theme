@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="x-ua-compatible" content="ie=edge" />
+  <title>USC | Slate Wrapper</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip link -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Site header -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="https://usc.edu" aria-label="University home">
+        <span class="brand-mark" aria-hidden="true"><img alt="USC Shield Logo" src="Small-Use-Shield_CardOnTrans.png"/></span>
+        <span class="brand-text">University of Southern California</span>
+      </a>
+    </div>
+
+    <!-- Primary nav (horizontal) -->
+	 <!--
+    <nav class="site-nav" role="navigation" aria-label="Primary">
+		 
+      <div class="container">
+        <ul class="topnav" role="list">
+          <li><a href="#">Home</a></li>
+
+          <li class="has-submenu">
+            <details>
+              <summary>Admissions</summary>
+              <ul class="submenu" role="list">
+                <li><a href="#">Undergraduate</a></li>
+                <li><a href="#">Graduate</a></li>
+                <li><a href="#">International</a></li>
+              </ul>
+            </details>
+          </li>
+
+          <li class="has-submenu">
+            <details>
+              <summary>Programs</summary>
+              <ul class="submenu" role="list">
+                <li><a href="#">Program A</a></li>
+                <li><a href="#">Program B</a></li>
+                <li><a href="#">Program C</a></li>
+              </ul>
+            </details>
+          </li>
+
+          <li><a href="#">Resources</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+  
+    </nav>
+-->
+	
+  </header>
+
+  <!-- Main content wrapper (mount Slate here) -->
+  <main id="main" class="site-main" role="main">
+    <div class="container content">
+      <!-- Slate content mounts here (iframe/include/server-side) -->
+      <div class="slate-shell" aria-label="Slate content region">
+        <div id="slate">SLATE GOES HERE</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <section aria-label="Footer quick links">
+        <ul class="footer-links" role="list">
+          <li><a href="https://accessibility.usc.edu/accessibility-at-usc/digital-accessibility">Accessibility</a></li>
+          <li><a href="https://usc.edu/privacy-notice/">Privacy Notice</a></li>
+        </ul>
+      </section>
+      <p class="footer-meta">© <span id="year"></span> University of Southern California</p>
+    </div>
+    <script>
+      // Year stamp without adding JS dependencies elsewhere
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>
